@@ -20,6 +20,12 @@ Place Dirt, Coarse Drit, Sand, gravel or Sponges on top to sieve
 
 ![](https://media.giphy.com/media/TalW6HKOdmVjmezczG/giphy.gif)
 
+**Mesh**
+
+The Mesh are use in the sieve to sieve blocks, higer tire mesh give more items 
+
+![](https://media.giphy.com/media/bqXRO3aRwPO8yfHuw5/giphy.gif)
+
 **Barrels**
 
 Place Cobblestone or Compost Block om top
