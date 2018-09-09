@@ -1,3 +1,7 @@
+**Skyblock Crafter**
+
+![](https://media.giphy.com/media/dtj3nC6tymAZnO3K2d/giphy.gif)
+
 **Sieves**
 
 Place Dirt, Coarse Drit, Sand, gravel or Sponges on top to sieve
@@ -21,3 +25,7 @@ Place Cobblestone or Compost Block om top
 **Silver Tools**
 
 ![](https://media.giphy.com/media/EEzGDwLnHehlT4BlA3/giphy.gif)
+
+**Compost Piece**
+
+![](https://media.giphy.com/media/1BGSJesHILRLWiAL9C/giphy.gif)
