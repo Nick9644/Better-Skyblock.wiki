@@ -1,6 +1,6 @@
 **Sieves**
 
-Place Dirt, Sand gravel or Sponges on top to sieve
+Place Dirt, Coarse Drit, Sand, gravel or Sponges on top to sieve
 
 ![](https://media.giphy.com/media/TalW6HKOdmVjmezczG/giphy.gif)
 
