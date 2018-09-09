@@ -13,3 +13,11 @@ Place Cobblestone or Compost Block om top
 **Pebbles**
 
 ![](https://media.giphy.com/media/1dOLzFDm6sHBGPARMq/giphy.gif)
+
+**Copper Tools**
+
+![](https://media.giphy.com/media/69C1GTxOet5Tu8yMAw/giphy.gif)
+
+**Silver Tools**
+
+![](https://media.giphy.com/media/EEzGDwLnHehlT4BlA3/giphy.gif)
