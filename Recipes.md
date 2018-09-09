@@ -29,3 +29,11 @@ Place Cobblestone or Compost Block om top
 **Compost Piece**
 
 ![](https://media.giphy.com/media/1BGSJesHILRLWiAL9C/giphy.gif)
+
+**Compost Block**
+
+![](https://media.giphy.com/media/XIrKICXrGVAJtrUkMf/giphy.gif)
+
+**Shears**
+
+![](https://media.giphy.com/media/1RzGOsZUGs85GFgeQH/giphy.gif)
