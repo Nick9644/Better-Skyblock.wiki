@@ -40,5 +40,6 @@ Place Cobblestone or Compost Block om top
 
 **Hammers**
 
-Use to get sand and gravel by breaking cobblestone and gravel 
+Use to get sand and gravel by breaking cobblestone and gravel.
+
 ![](https://media.giphy.com/media/xUL1Nh9vDAhcIZ391h/giphy.gif)
