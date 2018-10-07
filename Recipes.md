@@ -44,6 +44,10 @@ Place Cobblestone or Compost Block om top
 
 ![](https://media.giphy.com/media/EEzGDwLnHehlT4BlA3/giphy.gif)
 
+**Emerald Tools**
+
+![](https://media.giphy.com/media/ycDqRpa5XRhhaycaiq/giphy.gif)
+
 **Compost Piece**
 
 ![](https://media.giphy.com/media/1BGSJesHILRLWiAL9C/giphy.gif)
