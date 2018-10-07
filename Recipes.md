@@ -71,3 +71,7 @@ Use to get sand and gravel by breaking cobblestone and gravel.
 A new fancy way of storing items
 
 ![](https://media.giphy.com/media/fCU3KXMALjPj1381k9/giphy.gif)
+
+**Painter**
+
+![](https://media.giphy.com/media/SJWtURXbyHBaCTkddP/giphy.gif)
