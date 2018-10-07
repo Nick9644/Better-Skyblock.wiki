@@ -7,3 +7,4 @@ Added
 - Enchanted Sieves
 - Wooden Barrels Hopper Input & Ouput
 - More Recipes For Vanilla Blocks
+- Painter
