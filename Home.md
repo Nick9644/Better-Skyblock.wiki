@@ -1,3 +1,5 @@
 **Welcome to the Better Skyblock wiki!**
 
-[Recipes](https://github.com/Nick9644/Better-Skyblock.wiki.git)
+[Changelog](https://github.com/Nick9644/Better-Skyblock/wiki/Changelog)
+
+[Recipes](https://github.com/Nick9644/Better-Skyblock/wiki/Recipes)
