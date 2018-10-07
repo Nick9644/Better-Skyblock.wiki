@@ -65,3 +65,8 @@ Place Cobblestone or Compost Block om top
 Use to get sand and gravel by breaking cobblestone and gravel.
 
 ![](https://media.giphy.com/media/kFNjDszCaS7DZQQGAi/giphy.gif)
+
+**Creates**
+
+A new fancy way of storing items
+![](https://media.giphy.com/media/fCU3KXMALjPj1381k9/giphy.gif)
