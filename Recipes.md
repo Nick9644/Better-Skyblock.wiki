@@ -58,10 +58,10 @@ Place Cobblestone or Compost Block om top
 
 **Shears**
 
-![](https://media.giphy.com/media/1RzGOsZUGs85GFgeQH/giphy.gif)
+![](https://media.giphy.com/media/pjPJAtUAjf46WIOal0/giphy.gif)
 
 **Hammers**
 
 Use to get sand and gravel by breaking cobblestone and gravel.
 
-![](https://media.giphy.com/media/xUL1Nh9vDAhcIZ391h/giphy.gif)
+![](https://media.giphy.com/media/kFNjDszCaS7DZQQGAi/giphy.gif)
